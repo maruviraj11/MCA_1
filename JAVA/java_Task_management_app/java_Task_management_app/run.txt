@@ -1,0 +1,6 @@
+mvn clean compile
+
+
+mvn clean package
+
+mvn tomcat7:run
